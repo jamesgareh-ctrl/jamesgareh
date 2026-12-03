@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://james.gareh.co.uk/sitemap.xml
